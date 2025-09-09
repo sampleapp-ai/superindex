@@ -1,0 +1,48 @@
+# Git and version control
+.git
+.gitignore
+.github
+
+# Python-generated files
+**/__pycache__
+**/*.py[oc]
+**/build
+**/dist
+**/wheels
+**/*.egg-info
+
+# Virtual environments
+venv/
+**/.venv
+**/.venv/**/*
+
+# Development files
+fly.json
+launch.md
+.DS_Store
+*.log
+
+# Docker files
+Dockerfile*
+docker-compose*.yml
+.dockerignore
+
+# Environment and secrets
+.env
+.env.*
+*.env
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Documentation
+README.md
+NOTICE

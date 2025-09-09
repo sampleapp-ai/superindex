@@ -1,0 +1,18 @@
+[project]
+name = "superindex-mcp"
+version = "0.1.0"
+description = "SuperIndex MCP provides up-to-date API/SDK context for coding agents. Powered by Team Sampleapp.ai."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp>=2.11.3",
+    "mcp[cli]>=1.12.2",
+    "requests>=2.32.3",
+    "python-dotenv>=1.1.0"
+]
+license = { text = "MIT" }
+authors = [{ name = "Sampleapp.ai Team" }]
+
+[project.urls]
+Homepage = "https://github.com/sampleapp-ai/superindex"
+Issues = "https://github.com/sampleapp-ai/superindex/issues"
