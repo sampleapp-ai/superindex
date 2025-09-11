@@ -6,6 +6,15 @@ SuperIndex MCP is a MCP server that enables AI coding agents to retrieve latest 
 
 [<img alt="Install in VS Code" src="https://img.shields.io/badge/Install%20in%20VS%20Code-0098FF?style=for-the-badge&logo=visualstudiocode&logoColor=white">](https://insiders.vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%7B%22name%22%3A%22superindex%22%2C%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22mcp-remote%22%2C%22https%3A%2F%2Fmcp.superindex.dev%2Fmcp%22%5D%7D)
 
+## 📹 Demo
+
+<video width="800" controls>
+  <source src="./public/superindex.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
+_Watch SuperIndex MCP in action with Cursor._
+
 ## Why SuperIndex MCP?
 
 ### Problems with Coding Agents today
