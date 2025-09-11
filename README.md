@@ -8,10 +8,7 @@ SuperIndex MCP is a MCP server that enables AI coding agents to retrieve latest 
 
 ## 📹 Demo
 
-<video width="800" controls>
-  <source src="./public/superindex.mp4" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
+[![SuperIndex MCP Demo](https://img.youtube.com/vi/8uLD8bTwZVc/0.jpg)](https://youtu.be/8uLD8bTwZVc)
 
 _Watch SuperIndex MCP in action with Cursor._
 
